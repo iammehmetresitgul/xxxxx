@@ -1,105 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Sora:wght@400;500;600;700&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Sora:wght@400;500;600;700&display=swap');
-
 @layer base {
   :root {
-    /* Nature-inspired palette */
-    --background: 45 30% 98%;
-    --foreground: 160 25% 15%;
+    /* Modern Startup Palette */
+    /* #A49E8D (warm beige), #504136 (dark brown), #689689 (sage green), #B2E6D4 (mint), #83E8BA (light mint) */
+
+    --background: 140 35% 96%;
+    --foreground: 25 15% 25%;
 
     --card: 0 0% 100%;
-    --card-foreground: 160 25% 15%;
+    --card-foreground: 25 15% 25%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 160 25% 15%;
+    --popover-foreground: 25 15% 25%;
 
-    /* Teal/Green primary - growth, nature */
-    --primary: 162 63% 41%;
+    /* Primary: Sage green #689689 */
+    --primary: 165 22% 50%;
     --primary-foreground: 0 0% 100%;
-    --primary-glow: 162 63% 55%;
+    --primary-glow: 165 22% 60%;
 
-    /* Warm orange secondary - energy, entrepreneurship */
-    --secondary: 32 95% 55%;
-    --secondary-foreground: 0 0% 100%;
+    /* Secondary: Light mint #83E8BA */
+    --secondary: 155 66% 71%;
+    --secondary-foreground: 25 15% 25%;
 
-    --muted: 160 15% 92%;
-    --muted-foreground: 160 10% 45%;
+    --muted: 140 20% 92%;
+    --muted-foreground: 25 10% 45%;
 
-    --accent: 162 45% 90%;
-    --accent-foreground: 162 63% 30%;
+    --accent: 155 50% 88%;
+    --accent-foreground: 25 15% 25%;
 
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 160 20% 88%;
-    --input: 160 20% 88%;
-    --ring: 162 63% 41%;
+    --border: 140 15% 88%;
+    --input: 140 15% 88%;
+    --ring: 165 22% 50%;
 
     --radius: 1rem;
 
-    /* Custom gradients */
-    --gradient-primary: linear-gradient(135deg, hsl(162, 63%, 41%) 0%, hsl(172, 66%, 50%) 100%);
-    --gradient-warm: linear-gradient(135deg, hsl(32, 95%, 55%) 0%, hsl(45, 93%, 58%) 100%);
-    --gradient-hero: linear-gradient(180deg, hsl(162, 40%, 95%) 0%, hsl(45, 30%, 98%) 100%);
-    --gradient-card: linear-gradient(180deg, hsl(0, 0%, 100%) 0%, hsl(160, 20%, 98%) 100%);
+    /* Custom gradients with new palette */
+    --gradient-primary: linear-gradient(135deg, hsl(165, 22%, 50%) 0%, hsl(155, 66%, 71%) 100%);
+    --gradient-warm: linear-gradient(135deg, hsl(155, 50%, 88%) 0%, hsl(155, 66%, 71%) 100%);
+    --gradient-hero: linear-gradient(180deg, hsl(155, 50%, 95%) 0%, hsl(140, 35%, 96%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0, 0%, 100%) 0%, hsl(140, 20%, 98%) 100%);
 
     /* Shadows */
-    --shadow-sm: 0 2px 8px -2px hsl(162 30% 20% / 0.08);
-    --shadow-md: 0 8px 24px -4px hsl(162 30% 20% / 0.12);
-    --shadow-lg: 0 16px 48px -8px hsl(162 30% 20% / 0.16);
-    --shadow-glow: 0 0 40px hsl(162 63% 50% / 0.25);
+    --shadow-sm: 0 2px 8px -2px hsl(25 15% 25% / 0.08);
+    --shadow-md: 0 8px 24px -4px hsl(25 15% 25% / 0.12);
+    --shadow-lg: 0 16px 48px -8px hsl(25 15% 25% / 0.16);
+    --shadow-glow: 0 0 40px hsl(165 22% 50% / 0.25);
 
     --sidebar-background: 0 0% 98%;
-    --sidebar-foreground: 240 5.3% 26.1%;
-    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-foreground: 25 15% 25%;
+    --sidebar-primary: 165 22% 50%;
     --sidebar-primary-foreground: 0 0% 98%;
-    --sidebar-accent: 240 4.8% 95.9%;
-    --sidebar-accent-foreground: 240 5.9% 10%;
-    --sidebar-border: 220 13% 91%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --sidebar-accent: 140 20% 95%;
+    --sidebar-accent-foreground: 25 15% 25%;
+    --sidebar-border: 140 15% 88%;
+    --sidebar-ring: 165 22% 50%;
   }
 
   .dark {
-    --background: 160 25% 8%;
-    --foreground: 45 30% 95%;
+    --background: 25 20% 10%;
+    --foreground: 140 30% 95%;
 
-    --card: 160 20% 12%;
-    --card-foreground: 45 30% 95%;
+    --card: 25 15% 15%;
+    --card-foreground: 140 30% 95%;
 
-    --popover: 160 20% 12%;
-    --popover-foreground: 45 30% 95%;
+    --popover: 25 15% 15%;
+    --popover-foreground: 140 30% 95%;
 
-    --primary: 162 63% 50%;
-    --primary-foreground: 160 25% 8%;
-    --primary-glow: 162 63% 60%;
+    --primary: 165 22% 55%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 165 22% 65%;
 
-    --secondary: 32 90% 60%;
-    --secondary-foreground: 160 25% 8%;
+    --secondary: 155 66% 65%;
+    --secondary-foreground: 25 20% 10%;
 
-    --muted: 160 15% 18%;
-    --muted-foreground: 160 10% 60%;
+    --muted: 25 10% 20%;
+    --muted-foreground: 140 10% 60%;
 
-    --accent: 162 30% 20%;
-    --accent-foreground: 162 63% 70%;
+    --accent: 165 20% 25%;
+    --accent-foreground: 155 66% 71%;
 
     --destructive: 0 62% 50%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 160 15% 20%;
-    --input: 160 15% 20%;
-    --ring: 162 63% 50%;
+    --border: 25 10% 25%;
+    --input: 25 10% 25%;
+    --ring: 165 22% 55%;
 
-    --sidebar-background: 240 5.9% 10%;
-    --sidebar-foreground: 240 4.8% 95.9%;
-    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-background: 25 20% 10%;
+    --sidebar-foreground: 140 30% 95%;
+    --sidebar-primary: 165 22% 55%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 240 3.7% 15.9%;
-    --sidebar-accent-foreground: 240 4.8% 95.9%;
-    --sidebar-border: 240 3.7% 15.9%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --sidebar-accent: 25 10% 20%;
+    --sidebar-accent-foreground: 140 30% 95%;
+    --sidebar-border: 25 10% 25%;
+    --sidebar-ring: 165 22% 55%;
   }
 }
 
@@ -139,7 +141,7 @@
   }
 
   .text-gradient {
-    background: linear-gradient(135deg, hsl(162, 63%, 41%) 0%, hsl(172, 66%, 50%) 100%);
+    background: linear-gradient(135deg, hsl(165, 22%, 50%) 0%, hsl(155, 66%, 71%) 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -191,10 +193,10 @@
 
 @keyframes pulse-glow {
   0%, 100% {
-    box-shadow: 0 0 20px hsl(162 63% 50% / 0.3);
+    box-shadow: 0 0 20px hsl(165 22% 50% / 0.3);
   }
   50% {
-    box-shadow: 0 0 40px hsl(162 63% 50% / 0.5);
+    box-shadow: 0 0 40px hsl(165 22% 50% / 0.5);
   }
 }
 
